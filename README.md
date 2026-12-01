@@ -1,124 +1,21 @@
-# 👋 Hey, I'm Sudip Dolai
+# 💫 About Me:
+🔭 I'm currently working on AI-powered applications and full-stack projects<br><br>👯 I'm looking to collaborate on Open Source, AI and Backend Development<br><br>🤝 I'm looking for help with System Design and scalable backend architecture<br><br>🌱 I'm currently learning Data Structures & Algorithms, Backend Development and AI<br><br>💬 Ask me about C++, Python, JavaScript, APIs and AI projects<br><br>⚡ Fun fact: I love turning ideas into real-world software products.
 
-### I turn ideas into software. I build products that solve real problems.
 
-**Computer Science Engineering Student · Software Developer · AI Enthusiast**
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/uni_sudip_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sudip-dolai) 
 
-I'm a developer who enjoys building things from scratch — from backend systems and AI-powered applications to tools that solve everyday problems.
+# 💻 Tech Stack:
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Sudip-dolai&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Sudip-dolai&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sudip-dolai&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-I believe in learning by building, experimenting with new technologies, and turning ideas into working products.
-
----
-
-## ⚡ What I'm Building
-
-| Project          | What it does                                       |
-| :--------------- | :------------------------------------------------- |
-| 🚀 **AgentFlow** | AI-powered automation for real estate agents       |
-| 🎯 **JobHunter** | AI-assisted job discovery and application tracking |
-| 🎙️ **Rehearse** | AI-powered interview preparation assistant         |
-| ✨ **Eva AI**     | AI skincare and weather companion                  |
-
-*Explore my repositories to see what I'm building.*
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Sudip-dolai&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Sudip-dolai&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🧠 My Developer Mindset
-
-```yaml
-currently:
-  building:
-    - AI-powered applications
-    - Backend systems
-    - Full-stack products
-
-  learning:
-    - Data Structures & Algorithms
-    - System Design
-    - Backend Architecture
-    - AI & Machine Learning
-
-  interested_in:
-    - Open Source
-    - AI Agents
-    - Developer Tools
-    - Scalable Software
-
-  philosophy: "Build. Break. Learn. Ship. Repeat."
-```
-
----
-
-## 🛠️ My Engineering Toolkit
-
-**Languages**
-
-
-
-
-
-
-\
-
-
-**Backend & Frameworks**
-
-
-
-\
-
-
-**Databases & Cloud**
-
-
-
-
-
-
-
-
-\
-
-
-**Frontend & Tools**
-
-
-
-
-
-
-\
-
-
-**Data & Other Technologies**
-
-
-
-\
-
-
----
-
-## 📊 GitHub Activity
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sudip-dolai&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sudip-dolai\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true\&count_private=true)" />   \<img width="49%" src="[https://streak-stats.demolab.com?user=Sudip-dolai&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Sudip-dolai\&theme=github-dark-blue\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sudip-dolai&layout=compact&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudip-dolai\&layout=compact\&theme=github_dark\&hide_border=true\&count_private=true)" /> \</p>
-
-### 🏆 My Open Source Contributions
-
-\<p align="center">   \<img src="[https://github-contributor-stats.vercel.app/api?username=Sudip-dolai&limit=5&theme=dark&combine_all_yearly_contributions=true](https://github-contributor-stats.vercel.app/api?username=Sudip-dolai\&limit=5\&theme=dark\&combine_all_yearly_contributions=true)" /> \</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new ideas.
-
-\<p align="left">   \<a href="[https://linkedin.com/in/sudip-dolai](https://linkedin.com/in/sudip-dolai)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/uni_sudip\_](https://instagram.com/uni_sudip_)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">   \<i>"Great software starts with curiosity and grows through consistency."\</i> \</p>
-
-\<p align="center">   \<sub>Designed & built by Sudip Dolai · Always learning, always building.\</sub> \</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
