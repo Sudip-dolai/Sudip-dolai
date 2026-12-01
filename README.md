@@ -45,7 +45,12 @@ const sudip = {
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,electron,postgres,mysql,sqlite,redis,supabase&perline=9" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=docker,cloudflare,gcp,git,github,playwright,pandas,numpy,ps&perline=9" />
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,gcp,git,github,ps&perline=9" />
+<br/><br/>
+<img src="https://img.shields.io/badge/-Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/-FFmpeg-171717?style=for-the-badge&logo=ffmpeg&logoColor=5cb85c" />
 
 </div>
 
