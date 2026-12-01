@@ -1,8 +1,15 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Sudip%20Dolai&fontSize=62&fontColor=00e5a8&animation=twinkling&fontAlignY=40&desc=AI%20%C2%B7%20Backend%20%C2%B7%20Systems&descAlignY=62&descSize=18&descColor=ffffff" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=6&section=header" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=00E5A8&center=true&vCenter=true&width=650&height=50&lines=%3E+Turning+ideas+into+real+software;%3E+Building+AI-powered+applications;%3E+Designing+scalable+backends;%3E+Learning+DSA+%26+System+Design+daily;%3E+Open+to+collaborate+on+Open+Source)](https://github.com/Sudip-dolai)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&duration=3500&pause=1500&color=00E5A8&center=true&vCenter=true&width=700&height=90&lines=%24+whoami;Sudip+Dolai)](https://github.com/Sudip-dolai)
+
+```bash
+sudip@dev:~$ cat role.txt
+AI · Backend · Systems
+```
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=7EE787&center=true&vCenter=true&width=650&height=40&lines=%3E+Turning+ideas+into+real+software;%3E+Building+AI-powered+applications;%3E+Designing+scalable+backends;%3E+Learning+DSA+%26+System+Design+daily;%3E+Open+to+collaborate+on+Open+Source)](https://github.com/Sudip-dolai)
 
 <a href="https://linkedin.com/in/sudip-dolai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/uni_sudip_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -67,18 +74,7 @@ const sudip = {
 
 <div align="center">
 
-<img width="95%" src="https://ghchart.rshah.org/00e5a8/Sudip-dolai" alt="Contribution graph" />
-
-</div>
-
-### `~/focus`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Building-AI%20Apps-00E5A8?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Learning-DSA-F7DF1E?style=for-the-badge&logo=leetcode&logoColor=black" />
-<img src="https://img.shields.io/badge/Exploring-System%20Design-0A66C2?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Open%20to-Collaboration-E4405F?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://ghchart.rshah.org/00e5a8/Sudip-dolai" width="90%" />
 
 </div>
 
@@ -90,4 +86,4 @@ const sudip = {
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=6&section=footer" />
