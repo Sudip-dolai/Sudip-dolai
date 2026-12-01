@@ -11,7 +11,7 @@ AI · Backend · Systems
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=7EE787&center=true&vCenter=true&width=650&height=40&lines=%3E+Turning+ideas+into+real+software;%3E+Building+AI-powered+applications;%3E+Designing+scalable+backends;%3E+Learning+DSA+%26+System+Design+daily;%3E+Open+to+collaborate+on+Open+Source)](https://github.com/Sudip-dolai)
 
-<a href="https://linkedin.com/in/sudip-dolai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://linkedin.com/in/sudip-dolai-74a767289"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/uni_sudip_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Sudip-dolai&label=Views&color=00e5a8&style=for-the-badge" />
 
